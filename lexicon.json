@@ -1,0 +1,195 @@
+{
+  "lexicon_info": {
+    "language": "Fulfulde",
+    "dialect": "Adamawa (Aadamankoore)",
+    "project_name": "Aadamankoore Comprehensive Scientific, Mathematical, and Technical AI Lexicon",
+    "core_identity": "Trilingual Digital Lexicon for Advanced Sciences & Technology",
+    "version": "2.0",
+    "last_updated": "2026-06-14"
+  },
+  "lexical_entries": [
+    {
+      "domain": "Advanced Mathematics & Cosmology / الرياضيات المتقدمة وعلم الكون",
+      "aadamankoore_term": "Limndal",
+      "plural_forms": ["limnde"],
+      "arabic_translation": "رياضة / رياضيات",
+      "english_equivalent": "Mathematics",
+      "definition_ar": "العلم الكلي الذي يدرس المنطق، والأنماط، والعلاقات بين المجردات (الأرقام، الأشكال، والفضاءات). إنه العلم الذي يبحث في 'لماذا' و'كيف' تتناغم القوانين الكونية. وهو 'علم تقدير الأنظمة' الذي يجمع بين (Anndal) وملكة المعرفة (Limngal) العد والحساب.",
+      "scientific_purpose_ar": "فهم القوانين التي تحكم الكون (Laataano)، وتفسير حركة المجرات (Doggirle)، وصياغة المعادلات التي تتنبأ بالظواهر قبل وقوعها.",
+      "contextual_example_ar": "عندما تحاول معرفة المسار الذي تسلكه الكواكب أو تبني جسراً يحتاج لتوازن القوى، فأنت هنا في رحاب Limndal."
+    },
+    {
+      "domain": "Arithmetic / علم الحساب",
+      "aadamankoore_term": "Limngal",
+      "plural_forms": ["limle"],
+      "arabic_translation": "حساب / حسابات",
+      "english_equivalent": "Arithmetic / Computation",
+      "definition_ar": "الفن الإجرائي الذي يعنى بالتعامل المباشر مع الأعداد من خلال العمليات الأربع الأساسية (الجمع، الطرح، الضرب، القسمة).",
+      "scientific_purpose_ar": "قضاء الحوائج اليومية من بيع وشراء وتقدير للمعدودات الملموسة.",
+      "contextual_example_ar": "عندما تعد رؤوس الماشية أو تحسب ثمن البضاعة، فأنت تمارس عملية حسابية."
+    },
+    {
+      "domain": "Mathematical Primitives / المصطلحات الرياضية الأساسية",
+      "sub_domain": "Numbers & Operations / الأعداد والعمليات",
+      "terms": [
+        { "term_fulfulde": "Limirde", "plural": ["limirle"], "arabic": "الرقم", "english": "Digit / Number" },
+        { "term_fulfulde": "Limorgal", "plural": ["limorle"], "arabic": "العدد", "english": "Numeral / Amount" },
+        { "term_fulfulde": "Wo'inindal", "arabic": "علم الجبر", "english": "Algebra (Science of restoring equations)" },
+        { "term_fulfulde": "Ɓeydal", "arabic": "عملية الجمع", "english": "Addition" },
+        { "term_fulfulde": "Ustal", "arabic": "عملية الطَّرح", "english": "Subtraction" },
+        { "term_fulfulde": "Cowal", "arabic": "عملية الضَّرب / عملية الرفع / التضعيف", "english": "Multiplication / Exponentiation" },
+        { "term_fulfulde": "Cowiraaɗum", "arabic": "مُضَعَّف بـ / مرفوع بـ / مضروب بـ", "english": "Multiplied by / Raised by" },
+        { "term_fulfulde": "Peccal", "arabic": "عملية القِسمة", "english": "Division" },
+        { "term_fulfulde": "Helol", "arabic": "عملية الكَسْر", "english": "Fractioning" },
+        { "term_fulfulde": "Fotindirol", "arabic": "عملية التساوي", "english": "Equality process" },
+        { "term_fulfulde": "Potindiral", "arabic": "مُعَادَلة", "english": "Equation" },
+        { "term_fulfulde": "Heltere", "plural": ["kelte"], "arabic": "كَسْر واحدٌ / مجموعة كسور", "english": "Fraction / Fractions" },
+        { "term_fulfulde": "Baɗal", "arabic": "عَمَلِيَّة / فِعْل", "english": "Operation / Process" },
+        { "term_fulfulde": "Njeñtudi", "arabic": "النتيجة", "english": "Result / Output value" }
+      ]
+    },
+    {
+      "domain": "Geometry & Measurements / الهندسة والقياسات",
+      "terms": [
+        { "term_fulfulde": "Eto", "arabic": "القياس", "english": "Measurement / Scale" },
+        { "term_fulfulde": "Etirgal", "plural": ["etirɗe", "etirle"], "arabic": "مقياس / ميزان / مكيال", "english": "Measuring Instrument / Scale / Gauge" },
+        { "term_fulfulde": "Loñoodu", "plural": ["loñooɗi"], "arabic": "الزاوية / الرُّكن", "english": "Angle / Corner" },
+        { "term_fulfulde": "Portol", "arabic": "الخط المستقيم", "english": "Straight line" },
+        { "term_fulfulde": "Teemerol", "arabic": "النسبة المئوية", "english": "Percentage" },
+        { "term_fulfulde": "Taƴoral", "arabic": "القِطَاع", "english": "Sector / Segment" },
+        { "term_fulfulde": "Mbeɗu", "arabic": "الدَّآئِرة / الطَّبق / الطبقة العُليا من سطح الأرض", "english": "Circle / Disc / Crust Surface" },
+        { "term_fulfulde": "Mbeɗu Lesdi", "arabic": "الطبقة العُليا من سطح الأرض", "english": "Earth's Crust / Upper Surface" },
+        { "term_fulfulde": "Taarde", "arabic": "هالة القمر: دائرة تتشكل حول القمر", "english": "Lunar Halo" },
+        { "term_fulfulde": "Tatinaaŋol", "arabic": "الشَّكل المثلَّث / مُثَلَّث الشَّكل", "english": "Triangle / Triangular shape" },
+        { "term_fulfulde": "Tatindirŋol", "arabic": "مُثلَّث متساوي الأضلاع", "english": "Equilateral triangle" },
+        { "term_fulfulde": "Naynaaŋol", "arabic": "مُربَّع الشَّكل / الشَّكل المُربَّع", "english": "Square shape" },
+        { "term_fulfulde": "Juutinaagol", "arabic": "مُستطِيل الشَّكل / الشَّكل المُستطِيل", "english": "Rectangle shape" },
+        { "term_fulfulde": "Loowudi", "arabic": "الحجم", "english": "Volume" },
+        { "term_fulfulde": "Weertaaŋo", "arabic": "المِسَاحة", "english": "Area" },
+        { "term_fulfulde": "Taarol", "arabic": "المُحِيط", "english": "Perimeter / Circumference" },
+        { "term_fulfulde": "Hakkundeewol", "arabic": "القُطر / قُطْر الدَّآئرة", "english": "Diameter" },
+        { "term_fulfulde": "Hakkundeewol mbeɗu", "arabic": "قُطْر الدَّآئرة", "english": "Circle Diameter" },
+        { "term_fulfulde": "Reeta-hakkundeewol", "arabic": "نِصْف القُطْر", "english": "Radius" },
+        { "term_fulfulde": "Daŋraŋal", "plural": ["daŋraŋe"], "arabic": "عمود قائم / دُعامة / ركيزة / وتد / سناد / نصب", "english": "Perpendicular Pillar / Support / Strut" },
+        { "term_fulfulde": "Daŋrariɗinol / ɗaŋriɗinki / daŋriɗingo", "arabic": "تعامُد: تشكيل خطان زاوية قائمة وذلك بنزول أحدهما عمودياً على الآخر", "english": "Perpendicularity / Orthogonal alignment" }
+      ]
+    },
+    {
+      "domain": "Advanced Mathematical Algebra / الجبر الرياضي المتقدم",
+      "terms": [
+        { "term_fulfulde": "Ɗaɗol Nayinaaŋol", "arabic": "الجذر التربيعي", "english": "Square Root" },
+        { "term_fulfulde": "Fiɓre", "arabic": "العُقدة / المجهول في معادلة مثلاً ويرمز إليه بـ (X أو Y)", "english": "Variable / Algebraic Unknown Node (X/Y)" },
+        { "term_fulfulde": "Ƴeftaaŋo", "arabic": "الأُسِّ / رفع بقوة / تربيع", "english": "Exponent / Power / Squaring" },
+        { "term_fulfulde": "Nayinol", "arabic": "تربيع / رفع بالقوة 4", "english": "Power of Four" },
+        { "term_fulfulde": "Fiɓre ƴeftiraande ɗiɗi", "arabic": "المجهول أو العقدة المرفوعة بالرقم 2", "english": "Variable raised to the power of two (X²)" },
+        { "term_fulfulde": "Aardinirgal", "arabic": "المُعَامِل في الرياضيات", "english": "Coefficient" }
+      ]
+    },
+    {
+      "domain": "Engineering Sciences / علوم الهندسة والممارسة",
+      "terms": [
+        { "term_fulfulde": "Enjiniyaagal", "arabic": "عِلْمُ الهَنْدَسة كتخصص وفلسفة علمية", "english": "Engineering as a Science" },
+        { "term_fulfulde": "Enjiniyaaku", "arabic": "الهندسة (كممارسة وأخلاقيات عمل)", "english": "Engineering Practice / Ethos" },
+        { "term_fulfulde": "Enjinol / Enjinki / enjingo", "arabic": "هندسة / ممارسة نشاط الهندسة فعلّياً", "english": "Engineering activity / Act of engineering" },
+        { "term_fulfulde": "Enjinoowo", "plural": ["ɓe"], "arabic": "مُهندِّس", "english": "Engineer" },
+        { "term_fulfulde": "Enjiniyaagal Mahaale", "arabic": "الهندسة المدنية والعمرانية", "english": "Civil & Structural Engineering" },
+        { "term_fulfulde": "Enjiniyaagal Makanaaku", "arabic": "الهندسة الميكانيكية", "english": "Mechanical Engineering" },
+        { "term_fulfulde": "Jayŋoleeri", "arabic": "الكهرباء / التيار الكهربائي", "english": "Electricity / Electrical Current" },
+        { "term_fulfulde": "Enjiniyaagal Jayŋoleeri", "arabic": "الهندسة الكهربائية", "english": "Electrical Engineering" },
+        { "term_fulfulde": "Yuppaaki jayŋoleeri", "arabic": "تدفق كهربائي كثيف", "english": "High electrical flux / Surge" },
+        { "term_fulfulde": "Waañaaki jayŋoleeri", "arabic": "فيضان / إنتشار كهربائي", "english": "Electrical discharge / Overflow" },
+        { "term_fulfulde": "Enjinoowo jayŋoleeri", "arabic": "مُهندِس كهربائي", "english": "Electrical Engineer" }
+      ]
+    },
+    {
+      "domain": "Natural & Applied Sciences / العلوم الطبيعية والتطبيقية",
+      "sub_domains": [
+        {
+          "field": "Chemistry / الكيمياء",
+          "entries": [
+            { "term": "Anndal Kemya", "arabic": "علم الكيمياء", "english": "Chemistry (The Science)" },
+            { "term": "Kemyaagal", "arabic": "كيمياء كتخصص وفن", "english": "Chemistry domain / Methodology" },
+            { "term": "Kemyaaku", "arabic": "مُمَارسة الكيمياء كحرفة وعمل", "english": "Chemical profession / Practice" },
+            { "term": "Kemyoowo", "plural": ["kemyooɓe"], "arabic": "الكيميائي (العالِم)", "english": "Chemist (Scientist)" },
+            { "term": "Hemyol / hemyuki / hemyugo", "arabic": "يُهندِس كيميائياً: ممارسة نشاط الكيمياء بخلط المواد بمقادير", "english": "Chemical formulation / Compounding process" },
+            { "term": "Kemyuɗo", "plural": ["hemyuɓe"], "arabic": "مُمارِس الكيمياء / الفني المبادر", "english": "Chemical practitioner" }
+          ]
+        },
+        {
+          "field": "Biology & Veterinary / الأحياء والبيطرة",
+          "entries": [
+            { "term": "Anndal Tagalee", "arabic": "عِلمُ الأحياء", "english": "Biology (The core science)" },
+            { "term": "Annde Tagaale", "arabic": "علوم الأحياء (المعارف الشاملة)", "english": "Biological Sciences" },
+            { "term": "Tagaleeku", "arabic": "الأحياء كممارسة وفن وتطبيق ملموس", "english": "Biological practice / Field bio-work" },
+            { "term": "Moodibbo tagaleeku", "arabic": "الخبير بعلم الأحياء / عالم الأحياء / إحيائي", "english": "Biologist / Bio-expert" },
+            { "term": "Annduɗo Annde Tagaale", "arabic": "العارف بعلوم الأحياء", "english": "Biological Scholar" },
+            { "term": "Yeɓre Ndabbawankeere", "arabic": "القسم الحيواني / شعبة إدارة الحيوانات / قسم العناية الحيوانية", "english": "Animal husbandry dept / Veterinary division" },
+            { "term": "Ñawndoowo Naꞌi", "arabic": "مسؤول بيطري / طبيب بيطري / فني بيطرة", "english": "Veterinary Doctor / Livestock specialist" }
+          ]
+        },
+        {
+          "field": "Physics & Astronomy / الفيزياء والفلك الكوني",
+          "entries": [
+            { "term": "Anndal Fiskal", "arabic": "علم الفيزياء / علم الطبيعة", "english": "Physics (The Science)" },
+            { "term": "Fisikaagu", "arabic": "علم الفيزياء كتخصص مهني", "english": "Physics discipline" },
+            { "term": "Fskaagal", "arabic": "المجال العلمي والبحثي في الفيزياء", "english": "Physics research sector" },
+            { "term": "Futtaaŋo maŋŋo", "arabic": "الانفجار العظيم", "english": "The Big Bang" },
+            { "term": "Fooɗtaano laataano", "arabic": "التوسع الكوني", "english": "Cosmic Expansion" },
+            { "term": "Kippudi ndeenoori", "arabic": "سقفاً محفوظاً", "english": "Protected Canopy / Shielded atmosphere" },
+            { "term": "Anndal Weeyo", "arabic": "عِلمُ الفَلَكِ", "english": "Astronomy" },
+            { "term": "Weeyoogal", "arabic": "التخصص في علم الفلك وأدواته", "english": "Observational Astronomy domain" },
+            { "term": "Annduɗo Annde Weeyo", "arabic": "العالم في علوم الفلك", "english": "Astronomer" },
+            { "term": "Daŋriɗinal Naaŋe", "arabic": "التعامد الشمسي", "english": "Zenith / Solar Culmination" }
+          ]
+        },
+        {
+          "field": "Meteorology & Climate / الأرصاد والمناخ",
+          "entries": [
+            { "term": "Anndal Keɗital Sella", "arabic": "علم الارصاد الجوي", "english": "Meteorology" },
+            { "term": "Waylitto-sella", "arabic": "تغير المناخ / تغير الطقس / تغير الحالة الجوية", "english": "Climate Change / Weather mutation" },
+            { "term": "De'ere-sella", "arabic": "الكتمة / سكون في الحالة الجوية وانقطاع الرياح", "english": "Stagnant air / Atmospheric stillness" },
+            { "term": "Annduɗo Kiɗital-Sella", "arabic": "خبير الطقس / عالم الإرصاد الجوي", "english": "Meteorologist / Weather forecaster" },
+            { "term": "Faddam Gulol", "arabic": "الاحتباس الحراري", "english": "Global Warming / Thermal trapping" }
+          ]
+        }
+      ]
+    },
+    {
+      "domain": "Computer Science & Digital Networks / علم الحاسوب والشبكات الرقمية",
+      "terms": [
+        { "term_fulfulde": "Laylayto Laataano Yaajuŋo (LLY)", "abbreviation_en": "WWW", "arabic": "الشبكة العنكبوتية الدولية", "english": "World Wide Web" },
+        { "term_fulfulde": "Sappirde Nukkuuje Ŋootiɗinaande (SNW)", "abbreviation_en": "URL", "arabic": "مُحَدِّد موقع الموارِد المُوَحَّد", "english": "Uniform Resource Locator" },
+        { "term_fulfulde": "Internet / Hakkunde-laylayti", "arabic": "الإنترنت", "english": "Internet / Interconnected networks" },
+        { "term_fulfulde": "Maŋŋa-njaggu", "arabic": "الخادم المركزي", "english": "Server (Central computational server)" },
+        { "term_fulfulde": "Gaancirgal", "arabic": "متصفح كتطبيق برميجي", "english": "Browser (Application software)" },
+        { "term_fulfulde": "Gaancoowo", "arabic": "متصفح كشخص يبحث في الشبكة", "english": "Surfer / Web Browser (Person)" },
+        { "term_fulfulde": "Anndal Ketoral", "arabic": "علم الإحصاء", "english": "Statistics (The science)" },
+        { "term_fulfulde": "Ketorgel", "arabic": "الآلة الحاسبة الإلكترونية أو اليدوية", "english": "Calculator" },
+        { "term_fulfulde": "Ketoowal", "arabic": "الحاسوب / الكمبيوتر", "english": "Computer (Hardware/System)" },
+        { "term_fulfulde": "Anndal Ketoowal", "arabic": "علم الحاسوب / علم الكمبيوتر", "english": "Computer Science" },
+        { "term_fulfulde": "Nastinteeŋol", "arabic": "مُدخل - مسار التدفق الداخلي", "english": "Input stream / Path" },
+        { "term_fulfulde": "Nastinteeɗi", "arabic": "مُدخلات", "english": "Inputs" },
+        { "term_fulfulde": "Gurtinteeŋol", "arabic": "مُخرَج - مسار التدفق الخارجي", "english": "Output stream / Path" },
+        { "term_fulfulde": "Gurtinteeɗi", "arabic": "مخرجات", "english": "Outputs" },
+        { "term_fulfulde": "Cirel Annde", "arabic": "بيان / شريحة معرفية مفردة", "english": "Datum" },
+        { "term_fulfulde": "Ciron Annde", "arabic": "البيانات والمعطيات الرقمية الكثيفة", "english": "Data" },
+        { "term_fulfulde": "Annde", "arabic": "المعلومات المنظمة المكتسبة", "english": "Information" }
+      ]
+    },
+    {
+      "domain": "Literature, Rhetoric & Humanities / الآداب والبلاغة والإنسانيات",
+      "terms": [
+        { "term_fulfulde": "Anndal Njisɓudi Boliiɗe", "arabic": "علم الآداب / الدراسات الأدبية (دراسة فن صياغة وتأليف ونظم النصوص بكافة قوالبها)", "english": "Literary Studies / Science of Literature" },
+        { "term_fulfulde": "Annduɗo / Moodibbo Njisɓudi Boliiɗe", "arabic": "أديب / كاتب / روائي متمكن", "english": "Man of Letters / Author / Novelist" },
+        { "term_fulfulde": "Annduɗo / Moodibbo Njisɓudi Gimi", "arabic": "شاعِر / عالِم نظم الشِّعِر وقوافيه", "english": "Poet / Scholar of Prosody & Verse" },
+        { "term_fulfulde": "Gimol", "plural": ["gimi"], "arabic": "أُنشودة / شعر / أغنية", "english": "Chant / Poem / Song" },
+        { "term_fulfulde": "Gimoowo", "plural": ["yimooɓe"], "arabic": "فنان / مؤدٍ للنظم", "english": "Artist / Vocalist" },
+        { "term_fulfulde": "Anndal Luggal-Bolle", "arabic": "علم البلاغة (دراسة عمق الكلمة وفصاحتها وسياقها المطابق)", "english": "Rhetoric / Elocution Science" },
+        { "term_fulfulde": "Annduɗo / Moodibbo Luggal-bolle", "arabic": "عالم البلاغة / خبير علم البلاغة الفصيحة", "english": "Rhetorician / Rhetoric Expert" },
+        { "term_fulfulde": "Yisɓol / yisɓuki / yisɓugo", "arabic": "تنظيم / نسيج / تصنيف / نظم الشعر وتأليفه وحبك القوافي", "english": "Composition / Act of versification / Structuring texts" },
+        { "term_fulfulde": "Njisɓudi", "arabic": "نظام / منظومة / قواعد / ضبط / قانون هيكلي محكم", "english": "System / Framework / Regulatory Code" },
+        { "term_fulfulde": "Anndal diinaaji", "arabic": "علم الأديان والمقارنات الفكرية", "english": "Theology / Study of Religions" },
+        { "term_fulfulde": "Moodibbo Anndal Diinaaji", "arabic": "عالم الأديان / خبير علم الأديان البنيوي", "english": "Theologian / Religious Studies Scholar" },
+        { "term_fulfulde": "Siifaande Junŋo", "arabic": "إمضاء / توقيع باليد", "english": "Signature / Autograph" }
+      ]
+    }
