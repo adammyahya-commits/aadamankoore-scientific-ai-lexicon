@@ -54,6 +54,7 @@
         { "term_fulfulde": "Poondal", "arabic": "القياس", "english": "Measurement / Scale" },
         { "term_fulfulde": "Etirgal", "plural": ["etirɗe", "etirle"], "arabic": "مقياس / ميزان / مكيال", "english": "Measuring Instrument / Scale / Gauge" },
         { "term_fulfulde": "Loñoodu", "plural": ["loñooɗi"], "arabic": "الزاوية / الرُّكن", "english": "Angle / Corner" },
+        { "term_fulfulde": "Tiifre/Tiife", "arabic": "مسافة/ج.مسافات", "english": "Distance/pl.distances" },
         { "term_fulfulde": "Portiingol", "arabic": "الخط المستقيم", "english": "Straight line" },
         { "term_fulfulde": "Teemerol", "arabic": "النسبة المئوية", "english": "Percentage" },
         { "term_fulfulde": "Taƴoral", "arabic": "القِطَاع", "english": "Sector / Segment" },
