@@ -193,3 +193,44 @@
         { "term_fulfulde": "Siifaande Junŋo", "arabic": "إمضاء / توقيع باليد", "english": "Signature / Autograph" }
       ]
     }
+{
+  "domain": "ethics_and_cultural_values",
+  "concept_group": "pulaaku",
+  "entries": [
+    {
+      "fulfulde": "Semteende",
+      "arabic": "الحياء/الحشمة/التحفّظ",
+      "english": "Modesty/Restraint",
+      "definition_ar": "التحفّظ في إظهار الانفعال أو الحاجة أو التفاخر، وتجنّب ما يخدش الكرامة أمام الناس.",
+      "definition_en": "Emotional and social restraint that avoids exposing vulnerability, pride, or impropriety."
+    },
+    {
+      "fulfulde": "Munyal",
+      "arabic": "الصبر/ضبط النفس/الجلَد",
+      "english": "Patience/Endurance",
+      "definition_ar": "تحمّل الألم والشدّة والخصومة بصمتٍ ورباطة جأشٍ دون شكوى أو تسرّع.",
+      "definition_en": "Quiet endurance of hardship, pain, or provocation with composure and without complaint."
+    },
+    {
+      "fulfulde": "Hakkilo",
+      "arabic": "العقل/الفطنة/التبصّر",
+      "english": "Wisdom/Discernment",
+      "definition_ar": "حسن التبصّر ووزن الكلام واستباق العواقب ومراعاة السياق الاجتماعي قبل الفعل.",
+      "definition_en": "Prudent judgment, foresight, and measured speech guided by social awareness."
+    },
+    {
+      "fulfulde": "Ngodda/Ngorgu",
+      "arabic": "الشهامة/الشجاعة/النجدة",
+      "english": "Courage/Chivalry",
+      "definition_ar": "الثبات عند الشدائد، والقدرة على حماية الضعيف والوفاء بالالتزام.",
+      "definition_en": "Steadfastness in adversity, protective responsibility, and honorable bravery."
+    },
+    {
+      "fulfulde": "Kikku/Ndimaaku",
+      "arabic": "الكرامة/نُبل النفس/عزّة النفس",
+      "english": "Dignity/Nobility",
+      "definition_ar": "الترفّع عن الدنايا والغدر، وحفظ العهد والاسم الحسن.",
+      "definition_en": "Moral nobility, integrity, and refusal of anything demeaning or dishonorable."
+    }
+  ]
+}
