@@ -51,10 +51,10 @@
     {
       "domain": "Geometry & Measurements / الهندسة والقياسات",
       "terms": [
-        { "term_fulfulde": "Eto", "arabic": "القياس", "english": "Measurement / Scale" },
+        { "term_fulfulde": "Poondal", "arabic": "القياس", "english": "Measurement / Scale" },
         { "term_fulfulde": "Etirgal", "plural": ["etirɗe", "etirle"], "arabic": "مقياس / ميزان / مكيال", "english": "Measuring Instrument / Scale / Gauge" },
         { "term_fulfulde": "Loñoodu", "plural": ["loñooɗi"], "arabic": "الزاوية / الرُّكن", "english": "Angle / Corner" },
-        { "term_fulfulde": "Portol", "arabic": "الخط المستقيم", "english": "Straight line" },
+        { "term_fulfulde": "Portiingol", "arabic": "الخط المستقيم", "english": "Straight line" },
         { "term_fulfulde": "Teemerol", "arabic": "النسبة المئوية", "english": "Percentage" },
         { "term_fulfulde": "Taƴoral", "arabic": "القِطَاع", "english": "Sector / Segment" },
         { "term_fulfulde": "Mbeɗu", "arabic": "الدَّآئِرة / الطَّبق / الطبقة العُليا من سطح الأرض", "english": "Circle / Disc / Crust Surface" },
@@ -120,8 +120,8 @@
           "entries": [
             { "term": "Anndal Tagalee", "arabic": "عِلمُ الأحياء", "english": "Biology (The core science)" },
             { "term": "Annde Tagaale", "arabic": "علوم الأحياء (المعارف الشاملة)", "english": "Biological Sciences" },
-            { "term": "Tagaleeku", "arabic": "الأحياء كممارسة وفن وتطبيق ملموس", "english": "Biological practice / Field bio-work" },
-            { "term": "Moodibbo tagaleeku", "arabic": "الخبير بعلم الأحياء / عالم الأحياء / إحيائي", "english": "Biologist / Bio-expert" },
+            { "term": "Tagaaleeku", "arabic": "الأحياء كممارسة وفن وتطبيق ملموس", "english": "Biological practice / Field bio-work" },
+            { "term": "Moodibbo tagaaleeku", "arabic": "الخبير بعلم الأحياء / عالم الأحياء / إحيائي", "english": "Biologist / Bio-expert" },
             { "term": "Annduɗo Annde Tagaale", "arabic": "العارف بعلوم الأحياء", "english": "Biological Scholar" },
             { "term": "Yeɓre Ndabbawankeere", "arabic": "القسم الحيواني / شعبة إدارة الحيوانات / قسم العناية الحيوانية", "english": "Animal husbandry dept / Veterinary division" },
             { "term": "Ñawndoowo Naꞌi", "arabic": "مسؤول بيطري / طبيب بيطري / فني بيطرة", "english": "Veterinary Doctor / Livestock specialist" }
@@ -132,8 +132,8 @@
           "entries": [
             { "term": "Anndal Fiskal", "arabic": "علم الفيزياء / علم الطبيعة", "english": "Physics (The Science)" },
             { "term": "Fisikaagu", "arabic": "علم الفيزياء كتخصص مهني", "english": "Physics discipline" },
-            { "term": "Fskaagal", "arabic": "المجال العلمي والبحثي في الفيزياء", "english": "Physics research sector" },
-            { "term": "Futtaaŋo maŋŋo", "arabic": "الانفجار العظيم", "english": "The Big Bang" },
+            { "term": "Fiskaagal", "arabic": "المجال العلمي والبحثي في الفيزياء", "english": "Physics research sector" },
+            { "term": "Futtuŋo maŋŋo", "arabic": "الانفجار العظيم", "english": "The Big Bang" },
             { "term": "Fooɗtaano laataano", "arabic": "التوسع الكوني", "english": "Cosmic Expansion" },
             { "term": "Kippudi ndeenoori", "arabic": "سقفاً محفوظاً", "english": "Protected Canopy / Shielded atmosphere" },
             { "term": "Anndal Weeyo", "arabic": "عِلمُ الفَلَكِ", "english": "Astronomy" },
@@ -171,8 +171,8 @@
         { "term_fulfulde": "Nastinteeɗi", "arabic": "مُدخلات", "english": "Inputs" },
         { "term_fulfulde": "Gurtinteeŋol", "arabic": "مُخرَج - مسار التدفق الخارجي", "english": "Output stream / Path" },
         { "term_fulfulde": "Gurtinteeɗi", "arabic": "مخرجات", "english": "Outputs" },
-        { "term_fulfulde": "Cirel Annde", "arabic": "بيان / شريحة معرفية مفردة", "english": "Datum" },
-        { "term_fulfulde": "Ciron Annde", "arabic": "البيانات والمعطيات الرقمية الكثيفة", "english": "Data" },
+        { "term_fulfulde": "Cirel-Anndal", "arabic": "بيان / شريحة معرفية مفردة", "english": "Datum" },
+        { "term_fulfulde": "Ciron-Annde", "arabic": "البيانات والمعطيات الرقمية الكثيفة", "english": "Data" },
         { "term_fulfulde": "Annde", "arabic": "المعلومات المنظمة المكتسبة", "english": "Information" }
       ]
     },
